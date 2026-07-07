@@ -1,4 +1,4 @@
-# Week 4 Project — Code Scout
+# Week 5 Project — Code Scout
 
 Code Scout is a CLI coding agent for Week 4: it can search an unfamiliar repo, plan with todos, edit files behind approval prompts, run commands, and verify fixes with tests.
 
