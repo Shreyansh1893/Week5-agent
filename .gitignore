@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.agent/sessions/*.json
+.agent/todos.json
+target_repo/
